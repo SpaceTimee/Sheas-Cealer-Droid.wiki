@@ -20,17 +20,15 @@
 >   ```
 > </details>
 
-## 1. 填充 Sheas-Core.dll & Ona-Core.dll
+## 1. 填充 Ona-Core.dll
 1. 安装对应版本的 [Sheas Cealer](https://github.com/SpaceTimee/Sheas-Cealer)
-2. 在安装目录下找到 Sheas-Core.dll 和 Ona-Core.dll
-3. 在 Cealer 项目的依赖项中引用这些文件
+2. 在安装目录下找到 Ona-Core.dll
+3. 在 Cealer 项目的依赖项中引用该文件
 
 > <details>
 >   <summary>步骤 2, 3 的 cmd 替代指令 (修改 &lt;Path&gt; 为 Sheas Cealer 安装目录)</summary>
 >   
 >   ```cmd
->   mkdir ..\Sheas-Core\bin\Release\net8.0
->   copy <Path>\Sheas-Core.dll ..\Sheas-Core\bin\Release\net8.0
 >   mkdir ..\Ona-Core\bin\Release\net8.0
 >   copy <Path>\Ona-Core.dll ..\Ona-Core\bin\Release\net8.0
 >   ```
@@ -40,8 +38,6 @@
 >   <summary>步骤 2, 3 的 bash 替代指令 (修改 &lt;Path&gt; 为 Sheas Cealer 安装目录)</summary>
 >   
 >   ```bash
->   mkdir -p ../Sheas-Core/bin/Release/net8.0
->   cp <Path>/Sheas-Core.dll ../Sheas-Core/bin/Release/net8.0
 >   mkdir -p ../Ona-Core/bin/Release/net8.0
 >   cp <Path>/Ona-Core.dll ../Ona-Core/bin/Release/net8.0
 >   ```

@@ -12,7 +12,7 @@
 ### 启用选项
 1. 点击复制链接按钮
 2. 在所选浏览器中打开复制的链接
-3. 将 enable-command-line-on-non-rooted-devices 选项设置为 Enabled
+3. 将 Enable command line on non-rooted devices 选项设置为 Enabled
 4. 点击右下角按钮进入下一步
 
 > 如果无法自动复制链接请复制这个: chrome://flags/#enable-command-line-on-non-rooted-devices

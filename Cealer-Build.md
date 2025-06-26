@@ -44,8 +44,8 @@
 > </details>
 
 ## 2. 构建 Cealer.apk
-1. 还原 Cealer 项目所需的 Nuget 包
-2. 编译 Cealer 项目并生成即可
+1. 还原 Sheas-Cealer-Droid 项目所需的 Nuget 包
+2. 编译 Sheas-Cealer-Droid 项目并生成即可
 
 > <details>
 >   <summary>步骤 1, 2 的 cmd 指令</summary>

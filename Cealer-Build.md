@@ -23,7 +23,7 @@
 ## 1. 填充 Ona-Core.dll
 1. 安装对应版本的 [Sheas Cealer](https://github.com/SpaceTimee/Sheas-Cealer)
 2. 在安装目录下找到 Ona-Core.dll
-3. 在 Cealer 项目的依赖项中引用该文件
+3. 在 Sheas-Cealer-Droid 项目的依赖项中引用该文件
 
 > <details>
 >   <summary>步骤 2, 3 的 cmd 替代指令 (修改 &lt;Path&gt; 为 Sheas Cealer 安装目录)</summary>
